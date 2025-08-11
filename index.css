@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg, #1e90ff, #00bfff, #1e90ff);
+    background-size: 600% 600%;
+    animation: fondoAzul 10s ease infinite;
+    color: white;
+}
+
+/* Animación de degradado azul */
+@keyframes fondoAzul {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Estilo del título */
+h1 {
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Botón */
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: white;
+    color: #1e90ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, background-color 0.3s;
+}
+
+button:hover {
+    background-color: #f0f8ff;
+    transform: scale(1.05);
+}
+
+img {
+    padding: 20px 30px;
+
+}

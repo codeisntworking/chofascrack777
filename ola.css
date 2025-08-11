@@ -1,0 +1,60 @@
+/* Fondo azul psicodélico animado */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(270deg, #0000ff, #00ffff, #1e90ff, #00bfff, #007fff);
+    background-size: 1000% 1000%;
+    animation: fondoPsycho 8s ease infinite;
+}
+
+/* Animación del fondo */
+@keyframes fondoPsycho {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 100% 50%; }
+    50% { background-position: 0% 50%; }
+    75% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Estilo del título */
+h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    margin-top: 20px;
+}
+
+/* Video e imágenes: mismos estilos y tamaño */
+video, img {
+    display: block;
+    margin: 15px auto;
+    width: 60%;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid white;
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+/* Texto debajo de imágenes y videos */
+p {
+    
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+}
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+    video, img {
+        width: 100%;
+    }
+}
